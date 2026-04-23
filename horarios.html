@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImanBox | Horarios y Clases</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 60px;
+        }
+
+        .class-description {
+            margin-top: 60px;
+        }
+
+        .class-item {
+            background: #1e1e1e;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--primary-color);
+            border-radius: 4px;
+        }
+
+        .class-item h3 {
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+        }
+
+        .legend-color {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            margin-right: 5px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">IMAN<span class="highlight">BOX</span></a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="horarios.html" class="active">Horarios</a></li>
+                    <li><a href="precios.html">Precios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div>
+            <h1 class="animate-on-scroll">HORARIOS DE <span class="highlight">CLASE</span></h1>
+            <p class="animate-on-scroll delay-100">Reserva tu plaza y no te pierdas el WOD.</p>
+        </div>
+    </section>
+
+    <!-- Schedule Table -->
+    <section class="section">
+        <div class="container">
+            <div class="table-responsive animate-on-scroll">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Hora</th>
+                            <th>Lunes</th>
+                            <th>Martes</th>
+                            <th>Miércoles</th>
+                            <th>Jueves</th>
+                            <th>Viernes</th>
+                            <th>Sábado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>07:00</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>09:00</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-strength">Strength</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-strength">Strength</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-team">Team WOD (10:00)</td>
+                        </tr>
+                        <tr>
+                            <td>14:00</td>
+                            <td class="class-open">Open Box</td>
+                            <td class="class-open">Open Box</td>
+                            <td class="class-open">Open Box</td>
+                            <td class="class-open">Open Box</td>
+                            <td class="class-open">Open Box</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>17:00</td>
+                            <td class="class-skills">Gymnastics</td>
+                            <td class="class-mobility">Mobility</td>
+                            <td class="class-skills">Weightlifting</td>
+                            <td class="class-mobility">Mobility</td>
+                            <td class="class-open">Open Box</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>19:00</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>20:30</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td class="class-wod">WOD</td>
+                            <td>-</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Class Dictionary -->
+            <div class="class-description animate-on-scroll delay-100">
+                <h2 class="section-title">TIPOS DE <span class="highlight">ENTRENAMIENTO</span></h2>
+                <div class="class-item">
+                    <h3><span class="legend-color" style="background: rgba(255,255,255,0.2);"></span> WOD (Workout of
+                        the Day)</h3>
+                    <p>La clase principal. 60 minutos dirigidos que incluyen calentamiento, fuerza/técnica y el
+                        entrenamiento del día. Alta intensidad y adaptable a todos los niveles.</p>
+                </div>
+                <div class="class-item">
+                    <h3><span class="legend-color" style="background: rgba(33, 150, 243, 0.5);"></span> Strength /
+                        Weightlifting</h3>
+                    <p>Clases enfocadas exclusivamente en ganar fuerza y mejorar la técnica de levantamientos olímpicos
+                        (Snatch, Clean & Jerk).</p>
+                </div>
+                <div class="class-item">
+                    <h3><span class="legend-color" style="background: rgba(76, 175, 80, 0.5);"></span> Gymnastics &
+                        Mobility</h3>
+                    <p>Mejora tu control corporal, aprende a dominar la barra y las anillas, y trabaja tu flexibilidad
+                        para prevenir lesiones.</p>
+                </div>
+                <div class="class-item">
+                    <h3><span class="legend-color class-team"></span> Team WOD</h3>
+                    <p>Los sábados son para sufrir en equipo. Entrenamientos en parejas o tríos para fomentar la
+                        comunidad.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; text-align: center;" class="animate-on-scroll delay-200">
+                <div style="border: 1px solid #333; padding: 20px; display: inline-block; border-radius: 8px;">
+                    <h4 style="color: #888; font-size: 0.9rem;">RESERVA DE CLASES</h4>
+                    <p style="margin-bottom: 0;">Es obligatorio reservar plaza a través de nuestra App oficial.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 ImanBox CrossFit. Todos los derechos reservados.</p>
+            <div class="social-links" style="justify-content: center; margin-top: 15px;">
+                <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

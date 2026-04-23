@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ImanBox | Planes y Precios</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Open+Sans:wght@400;600&family=Roboto+Condensed:wght@700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1579758629938-03607ccdbaba?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') top/cover;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 60px;
+        }
+
+        .faq-section {
+            margin-top: 60px;
+        }
+
+        .faq-item {
+            background-color: #1e1e1e;
+            border-bottom: 1px solid #333;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px;
+            width: 100%;
+            text-align: left;
+            background: none;
+            border: none;
+            color: white;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            padding: 0 20px;
+            background-color: #252525;
+            color: #ccc;
+        }
+
+        .faq-answer p {
+            padding: 20px 0;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-item.active i {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">IMAN<span class="highlight">BOX</span></a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="horarios.html">Horarios</a></li>
+                    <li><a href="precios.html" class="active">Precios</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div>
+            <h1 class="animate-on-scroll">INVIERTE EN TI <span class="highlight">MISMO</span></h1>
+            <p class="animate-on-scroll delay-100">Sin matrícula. Sin permanencia. Solo resultados.</p>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section">
+        <div class="container">
+            <div class="pricing-grid">
+                <div class="price-card animate-on-scroll">
+                    <h3>DROP IN</h3>
+                    <div class="price">15€<span>/clase</span></div>
+                    <ul>
+                        <li>Acceso a 1 clase</li>
+                        <li>Ideal para probar</li>
+                        <li>Reserva inmediata</li>
+                    </ul>
+                    <a href="https://wa.me/1234567890" target="_blank" class="btn btn-outline">ELEGIR</a>
+                </div>
+                <div class="price-card popular animate-on-scroll delay-100">
+                    <div class="badge">RECOMENDADO</div>
+                    <h3>ILIMITADO MES</h3>
+                    <div class="price">75€<span>/mes</span></div>
+                    <ul>
+                        <li>Clases ilimitadas</li>
+                        <li>Acceso a Open Box</li>
+                        <li>Descuentos en seminarios</li>
+                    </ul>
+                    <a href="https://wa.me/1234567890" target="_blank" class="btn btn-primary">ELEGIR</a>
+                </div>
+                <div class="price-card animate-on-scroll delay-200">
+                    <h3>BONO 10</h3>
+                    <div class="price">120€<span>/bono</span></div>
+                    <ul>
+                        <li>10 sesiones (WOD u Open)</li>
+                        <li>Validez de 3 meses</li>
+                        <li>Perfecto si viajas mucho</li>
+                    </ul>
+                    <a href="https://wa.me/1234567890" target="_blank" class="btn btn-outline">ELEGIR</a>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section animate-on-scroll delay-200" style="max-width: 800px; margin: 60px auto 0;">
+                <h2 class="section-title">PREGUNTAS <span class="highlight">FRECUENTES</span></h2>
+
+                <div class="faq-item">
+                    <button class="faq-question">¿Hay matrícula de inscripción? <i
+                            class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>No, en ImanBox no cobramos matrícula. Solo pagas por el tiempo que decides entrenar con
+                            nosotros.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">¿Tengo permanencia? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Ninguna. Puedes cancelar tu suscripción avisando 5 días antes de finalizar el mes.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">¿Soy principiante, puedo apuntarme? <i
+                            class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>¡Por supuesto! La principal ventaja del CrossFit es que es escalable universalmente. Nuestros
+                            coaches adaptarán cada ejercicio a tu nivel actual.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">¿Tenéis descuentos para parejas o estudiantes? <i
+                            class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Sí, ofrecemos un 10% de descuento para parejas, estudiantes y cuerpos de seguridad del
+                            estado.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 ImanBox CrossFit. Todos los derechos reservados.</p>
+            <div class="social-links" style="justify-content: center; margin-top: 15px;">
+                <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+    <script>
+        // Simple FAQ Accordion Script
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                // Close others if desired, keeping simple specifically toggles current
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
